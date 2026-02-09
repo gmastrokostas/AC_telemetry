@@ -22,12 +22,6 @@ def speed_telemetry():
                 gear        = sm.Physics.gear
                 breake      = sm.Physics.brake * 100
 
-                #Will acccess the wheel_slip class and its attributes
-                wheel_slip         = sm.Physics.wheel_slip
-                front_left_w_slip  = wheel_slip.front_left
-                front_right_w_slip = wheel_slip.rear_right
-                rear_left_w_slip   = wheel_slip.front_left
-                rear_right_w_slip  = wheel_slip.rear_right
 
             time.sleep(0.015)  # Capture at 66Hz
 
